@@ -1,5 +1,4 @@
-﻿
-# Develope m 03
+﻿# Developer team 03
 
 Welcome to the official GitHub repository of **Team 03** — built as part of the *PLD / Git & GitHub Fundamentals (Session 02)* Team Challenge.
 
@@ -18,4 +17,4 @@ Our goal is to practice real-world collaboration using Git and GitHub workflows:
 
 ## Team Lead
 - **Salman Imamverdiyev** (`@th-arctic`)
- Team 03
+i Team 03
