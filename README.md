@@ -17,4 +17,3 @@ Our goal is to practice real-world collaboration using Git and GitHub workflows:
 
 ## Team Lead
 - **Salman Imamverdiyev** (`@th-arctic`)
-i Team 03
