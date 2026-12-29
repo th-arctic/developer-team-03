@@ -18,3 +18,9 @@ This file lists the members of Team 03, their GitHub usernames, assigned roles, 
 * **Developer 2** — Maintains `members.md` with team members' names, GitHub usernames, and roles.
 * **Developer 3** — Maintains `goals.md` with at least 5 learning goals.
 * **Developer 4** — Maintains `project-ideas.md` with at least 3 project ideas and brief descriptions.
+
+## Team Overview
+
+* **Team:** Team 03
+* **Size:** 4 members
+* **Repository:** `developer-team-03`
